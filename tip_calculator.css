@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 18px;
+}
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+h1{
+    text-align: center;
+}
+#content{
+    display: grid;
+    gap: 5px;
+    border: 3px solid rgba(128, 128, 128, 0.244);
+    border-radius: 15px;
+    padding: 20px;
+}
+form{
+    display: grid;
+    gap: 3px;
+}
+.mybtn{
+    background-color: rgb(0, 182, 0);
+    border-radius: 5px;
+    padding: 5px;
+}
